@@ -1,18 +1,4 @@
-Makanan
--------------
-Martabak	20
-Nachos		20
-Roti Cane	20
-Spaghetti	23
-
-Minuman
--------------
-Cappuchino	27
-Espresso	15
-Machiato	24
-Americano	20
-Teh Tarik	15
-
+nama sultan
 
 
 tambahkan data kalian yang tadi
